@@ -1,6 +1,15 @@
+<div align="center">
+
 # Mapanare
 
-Snake con estética arcade retro y temática venezolana, hecho en Flutter. 
+Snake con estética arcade retro y temática venezolana, hecho en Flutter.
+
+[![Jugar ahora](https://img.shields.io/badge/Jugar_ahora-mapanare-2E9E5B?style=for-the-badge&logo=vercel&logoColor=white)](https://mapanare.vercel.app)
+
+![Flutter](https://img.shields.io/badge/Flutter-0D233A?style=for-the-badge&logo=flutter&logoColor=02569B)
+![Dart](https://img.shields.io/badge/Dart-0D233A?style=for-the-badge&logo=dart&logoColor=0175C2)
+
+</div>
 
 <p align="center">
   <img src="docs/screenshots/inicio.png" width="240" alt="Pantalla de inicio">
@@ -55,3 +64,9 @@ lib/
 ├── howto/     # Guiones de las animaciones del tutorial
 └── arcade/    # Colores y tipografía
 ```
+
+## Autor
+
+Desarrollado por **Sneider Araque**.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Sneider22-0D233A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sneider22)
