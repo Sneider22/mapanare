@@ -4,10 +4,10 @@
 
 Snake con estética arcade retro y temática venezolana, hecho en Flutter.
 
-[![Jugar ahora](https://img.shields.io/badge/Jugar_ahora-mapanare-2E9E5B?style=for-the-badge&logo=vercel&logoColor=white)](https://mapanare.vercel.app)
+[![Jugar ahora](docs/badges/jugar-ahora-mapanare.svg)](https://mapanare.vercel.app)
 
-![Flutter](https://img.shields.io/badge/Flutter-0D233A?style=for-the-badge&logo=flutter&logoColor=02569B)
-![Dart](https://img.shields.io/badge/Dart-0D233A?style=for-the-badge&logo=dart&logoColor=0175C2)
+![Flutter](docs/badges/flutter.svg)
+![Dart](docs/badges/dart.svg)
 
 </div>
 
@@ -69,4 +69,4 @@ lib/
 
 Desarrollado por **Sneider Araque**.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Sneider22-0D233A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sneider22)
+[![GitHub](docs/badges/github-sneider22.svg)](https://github.com/Sneider22)
